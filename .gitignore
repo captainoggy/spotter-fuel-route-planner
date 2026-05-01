@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv/
+node_modules/
+staticfiles/
+media/
+*.egg-info/
+docs/

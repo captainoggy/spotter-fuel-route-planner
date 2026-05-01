@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spotter"
+version = "0.1.0"
+description = "Fuel-optimized route planning API in Django"
+requires-python = ">=3.12"
+dependencies = [
+  "Django>=6.0,<6.1",
+  "djangorestframework>=3.16,<3.17",
+  "gunicorn>=23.0,<24.0",
+  "psycopg[binary]>=3.2,<3.3",
+  "pyyaml>=6.0,<7.0",
+  "redis>=6.0,<7.0",
+  "requests>=2.32,<3.0",
+  "uritemplate>=4.1,<5.0",
+  "whitenoise>=6.9,<7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["spotter*", "core*", "fuel*", "routing*", "trips*"]
